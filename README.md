@@ -13,7 +13,7 @@ Portfólio: https://kelvinoliveiracode.github.io/portfolio/ · Projetos: https:/
 | | |
 |---|---|
 | Repositórios públicos | 118 |
-| Testes no OPIN BOT | 117 rápidos, sem rede e sem provider |
+| Testes no OPIN BOT | 138 rápidos, 142 na suíte completa |
 | Testes no SelfEvoPI | 1.303 (1.296 passam, 7 pulados) |
 | Formação DIO em 2026 | 310 horas em 7 bootcamps corporativos |
 | Cloud4All | 145 serviços de 16 provedores catalogados |
@@ -42,7 +42,7 @@ Meu projeto principal hoje: assistente pessoal local, daemon Node com interface 
 - Aprovações com regras permanentes e auditoria: ação externa proposta pelo bot só acontece com decisão registrada.
 - Metas em background com formato fechado e validação, pesquisa de fundo somente leitura, rotinas, especialistas, notícias diárias, tarefas e ideias.
 - Teto diário de custo, fallback de modelos e acesso remoto por túnel com token, nunca por porta aberta.
-- 117 testes rápidos em `node --test`, sem rede e sem provider; o teste real do Pi fica separado.
+- 138 testes rápidos em `node --test`, sem rede e sem provider; 142 na suíte completa, com os testes reais do Pi.
 
 Código: https://github.com/KelvinOliveiraCode/opin-bot · Caso de estudo: https://kelvinoliveiracode.github.io/portfolio/projetos/opin-bot/
 

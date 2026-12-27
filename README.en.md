@@ -13,7 +13,7 @@ Portfolio: https://kelvinoliveiracode.github.io/portfolio/ · Projects: https://
 | | |
 |---|---|
 | Public repositories | 118 |
-| OPIN BOT tests | 117 fast tests, no network and no provider |
+| OPIN BOT tests | 138 fast tests, 142 in the full suite |
 | SelfEvoPI tests | 1,303 (1,296 passing, 7 skipped) |
 | DIO training in 2026 | 310 hours across 7 corporate bootcamps |
 | Cloud4All | 145 services from 16 providers catalogued |
@@ -42,7 +42,7 @@ My main project today: a local personal assistant, a Node daemon with its own we
 - Approvals with permanent rules and an audit log: an external action proposed by the bot only happens with a recorded decision.
 - Background goals with a closed format and validation, read-only background research, routines, experts, daily news, tasks and ideas.
 - A daily cost cap, model fallbacks and remote access through a token-protected tunnel, never an open port.
-- 117 fast tests in `node --test`, with no network and no provider; the real Pi test stays separate.
+- 138 fast tests in `node --test`, with no network and no provider; 142 in the full suite, including the real Pi tests.
 
 Code: https://github.com/KelvinOliveiraCode/opin-bot · Case study: https://kelvinoliveiracode.github.io/portfolio/projetos/opin-bot/
 
