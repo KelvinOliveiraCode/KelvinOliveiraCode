@@ -12,7 +12,8 @@ Portfólio: https://kelvinoliveiracode.github.io/portfolio/ · Projetos: https:/
 
 | | |
 |---|---|
-| Repositórios públicos | 114 |
+| Repositórios públicos | 118 |
+| Testes no OPIN BOT | 117 rápidos, sem rede e sem provider |
 | Testes no SelfEvoPI | 1.303 (1.296 passam, 7 pulados) |
 | Formação DIO em 2026 | 310 horas em 7 bootcamps corporativos |
 | Cloud4All | 145 serviços de 16 provedores catalogados |
@@ -31,6 +32,19 @@ Todo número desta página vem de comando executado, certificado verificável ou
 - Publico e mantenho. Site no ar, repositório atualizado e número conferido valem mais que promessa.
 
 ## Obras
+
+### OPIN BOT
+
+Meu projeto principal hoje: assistente pessoal local, daemon Node com interface web própria rodando na minha máquina, usando o Pi Coding Agent como motor de raciocínio. Zero dependências npm, interface sem build, escuta só em 127.0.0.1. O agente de código continua no terminal; o OPIN BOT é a camada em volta.
+
+- Conversa principal e conversas paralelas, cada uma com sessão e histórico próprios, status e especialista ativo.
+- Memória em Markdown na minha máquina, revisada pelo modelo de fundo e editável à mão, com busca, histórico de versões e restauração.
+- Aprovações com regras permanentes e auditoria: ação externa proposta pelo bot só acontece com decisão registrada.
+- Metas em background com formato fechado e validação, pesquisa de fundo somente leitura, rotinas, especialistas, notícias diárias, tarefas e ideias.
+- Teto diário de custo, fallback de modelos e acesso remoto por túnel com token, nunca por porta aberta.
+- 117 testes rápidos em `node --test`, sem rede e sem provider; o teste real do Pi fica separado.
+
+Código: https://github.com/KelvinOliveiraCode/opin-bot · Caso de estudo: https://kelvinoliveiracode.github.io/portfolio/projetos/opin-bot/
 
 ### SelfEvoPI
 
@@ -104,7 +118,7 @@ Participação em eventos acadêmicos: XV CONNEPI 2026 (24h) e VIII SIEPEX 2026 
 
 ```text
 KELVIN OLIVEIRA
-+-- agentes     SelfEvoPI, orquestração, evals
++-- agentes     OPIN BOT, SelfEvoPI, orquestração, evals
 +-- dados       detecção de fraude, churn, KB-search
 +-- cyber       pentest 11 CWE, SIEM 7 regras
 +-- infra       VPC 3 camadas, Modbus do zero
@@ -118,7 +132,7 @@ KELVIN OLIVEIRA
 <details>
 <summary>Índice de projetos por área</summary>
 
-- Agentes e IA: SelfEvoPI, BIA, agente de suporte bancário RAG, gerador de currículos ATS
+- Agentes e IA: OPIN BOT, SelfEvoPI, BIA, agente de suporte bancário RAG, gerador de currículos ATS
 - Dados: detecção de fraude, análise de churn, previsão de inadimplência com XGBoost, previsão de demanda, KB-search, MLOps de drift
 - Backend: Kodapay, KodaBudget, portal com OAuth2 e RBAC, JavaForge, marketplace de serviços
 - Web: Kodaros, Cloud4All, Garimpo, portfólio, Olaria, SlideStage, FinVibe AI
